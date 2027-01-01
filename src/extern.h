@@ -97,7 +97,7 @@ extern char input_is_special;
 extern char output_is_special;
 extern char input_is_seekable;
 extern char output_is_seekable;
-extern int (*xstat) ();
+extern int (*xstat) (const char * restrict, struct stat * restrict);
 extern void (*copy_function) ();
 extern char *change_directory_option;
 
